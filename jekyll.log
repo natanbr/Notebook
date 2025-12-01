@@ -1,0 +1,25 @@
+Configuration file: /app/_config.yml
+            Source: /app
+       Destination: /app/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating...
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import "jekyll-theme-slate";
+  │         ^^^^^^^^^^^^^^^^^^^^
+  ╵
+    /app/assets/css/style.scss 1:9  root stylesheet
+DEPRECATION WARNING [import]: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+
+  ╷
+1 │ @import "rouge-github";
+  │         ^^^^^^^^^^^^^^
+  ╵
+    jekyll-theme-slate.scss 1:9     @import
+    /app/assets/css/style.scss 1:9  root stylesheet
+                    done in 0.082 seconds.
